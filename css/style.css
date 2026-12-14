@@ -61,6 +61,13 @@ body {
   margin-bottom: var(--space-7);
 }
 
+.page-icon {
+  display: block;
+  width: 72px;
+  height: 72px;
+  margin-bottom: var(--space-4);
+}
+
 .page-title {
   margin: 0 0 var(--space-2);
   font-size: clamp(2.5rem, 8vw, 3.75rem);

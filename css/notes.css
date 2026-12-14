@@ -1,0 +1,176 @@
+/* Styles for notes pages. Load after style.css. */
+
+body[data-year="1"] { --highlight: var(--highlight-year-1); }
+body[data-year="2"] { --highlight: var(--highlight-year-2); }
+body[data-year="3"] { --highlight: var(--highlight-year-3); }
+
+.note {
+  max-width: 46rem;
+}
+
+.back-link {
+  display: inline-block;
+  margin-bottom: var(--space-6);
+  padding: var(--space-2) 0;
+  color: var(--ink-soft);
+  font-family: var(--font-ui);
+  font-size: 0.9375rem;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  transition: color 150ms ease-out;
+}
+
+.back-link:hover,
+.back-link:focus-visible {
+  color: var(--ink);
+}
+
+.back-link:focus-visible,
+.note a:focus-visible,
+.note summary:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+.note-meta {
+  margin: var(--space-3) 0 0;
+  color: var(--ink-soft);
+  font-family: var(--font-ui);
+  font-size: 0.9375rem;
+}
+
+.note-section {
+  margin-top: var(--space-7);
+}
+
+.note-section h2 {
+  display: inline;
+  margin: 0;
+  font-size: 1.75rem;
+  line-height: 1.3;
+  background-image: linear-gradient(var(--highlight), var(--highlight));
+  background-repeat: no-repeat;
+  background-position: 0 90%;
+  background-size: 100% 45%;
+  text-wrap: balance;
+}
+
+.note-section h3 {
+  margin: var(--space-6) 0 var(--space-2);
+  font-size: 1.25rem;
+  line-height: 1.3;
+}
+
+.note-section h2 + * {
+  margin-top: var(--space-4);
+}
+
+.note p,
+.note li {
+  text-wrap: pretty;
+}
+
+.note p {
+  margin: 0 0 var(--space-4);
+}
+
+.note ul,
+.note ol {
+  margin: 0 0 var(--space-4);
+  padding-left: var(--space-5);
+}
+
+.note li {
+  margin-bottom: var(--space-2);
+}
+
+.note li::marker {
+  color: var(--ink-soft);
+}
+
+.note a {
+  color: inherit;
+  text-underline-offset: 3px;
+}
+
+.callout {
+  margin: var(--space-5) 0;
+  padding: var(--space-4) var(--space-5);
+  background: rgba(255, 255, 255, 0.7);
+  border: 1px solid var(--rule);
+  border-left: 6px solid var(--highlight);
+  border-radius: 4px 12px 12px 4px;
+}
+
+.callout > :last-child {
+  margin-bottom: 0;
+}
+
+.callout-title {
+  margin: 0 0 var(--space-2);
+  font-weight: 700;
+}
+
+.note code {
+  padding: 1px 6px;
+  background: rgba(26, 37, 64, 0.07);
+  border-radius: 4px;
+  font-size: 0.9em;
+}
+
+.note pre {
+  margin: var(--space-5) 0;
+  padding: var(--space-4);
+  overflow-x: auto;
+  background: rgba(26, 37, 64, 0.07);
+  border-radius: 8px;
+  font-size: 0.9375rem;
+  line-height: 1.5;
+}
+
+.note pre code {
+  padding: 0;
+  background: none;
+}
+
+.note table {
+  width: 100%;
+  margin: var(--space-5) 0;
+  border-collapse: collapse;
+  font-family: var(--font-ui);
+  font-size: 0.9375rem;
+  font-variant-numeric: lining-nums tabular-nums;
+}
+
+.note th,
+.note td {
+  padding: var(--space-2) var(--space-3);
+  border-bottom: 1px solid var(--rule);
+  text-align: left;
+}
+
+.note th {
+  border-bottom-color: var(--ink);
+}
+
+.note details {
+  margin-bottom: var(--space-3);
+  border-bottom: 1px solid var(--rule);
+}
+
+.note summary {
+  padding: var(--space-3) 0;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.note details > :not(summary) {
+  margin-left: var(--space-5);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .back-link {
+    transition: none;
+  }
+}
