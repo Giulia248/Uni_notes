@@ -1,6 +1,7 @@
 # Uni notes
 
 [English](#english) | [Italiano](#italiano)
+[Notes webapp link 📝](https://giulia248.github.io/Uni_notes/)
 
 ## English
 
