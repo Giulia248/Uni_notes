@@ -1,40 +1,60 @@
 <!doctype html>
 <html lang="en">
+
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Note title | Uni notes</title>
-  <link rel="icon" type="image/png" href="../img/icon.png">
-  <link rel="stylesheet" href="../css/style.css">
-  <link rel="stylesheet" href="../css/notes.css">
+  <link rel="icon" type="image/png" href="https://giulia248.github.io/Uni_notes/img/icon.png">
+  <link rel="stylesheet" href="https://giulia248.github.io/Uni_notes/css/style.css">
+  <link rel="stylesheet" href="https://giulia248.github.io/Uni_notes/css/notes.css">
 </head>
 <!--
-  How to use this template:
-  1. Put your PDF in the pdf folder, for example pdf/class-one-lecture-1.pdf.
-  2. Copy this file in the pages folder and rename it, for example pages/class-one.html.
-  3. Set data-year on the body to 1, 2 or 3. It picks the highlight colour of the year.
-  4. Change the title and the description.
-  5. Replace pdf/your-note.pdf with your file name, in both places (the viewer and the link below it).
-  6. Point the class link in index.html to the new file.
--->
+    How to use this template:
+    1. Put your PDF in the pdf folder, for example pdf/class-one-lecture-1.pdf.
+    2. Copy this file in the pages folder and rename it, for example pages/class-one.html.
+    3. Set data-year on the body to 1, 2 or 3. It picks the highlight colour of the year.
+    4. Change the title and the description.
+    5. Replace pdf/your-note.pdf with your file name, in both places (the viewer and the link below it).
+    6. Point the class link in index.html to the new file.
+    7. In the lessons index, list every lesson of the course and mark the current one with aria-current="page".
+  -->
+
 <body data-year="1">
   <main class="page note">
     <a class="back-link" href="https://giulia248.github.io/Uni_notes/">Back to all classes</a>
-      <a class="back-link" href="https://giulia248.github.io/Uni_notes/pages/reti_cloud/reti_cloud_1.html">Previous Lesson</a>
+    <a class="back-link" href="https://giulia248.github.io/Uni_notes/">Previous
+      Lesson</a>
 
+          <!-- Title + Description-->
     <header class="page-header">
-      <img class="page-icon" src="../img/icon.png" alt="" width="72" height="72">
+      <img class="page-icon" src="https://giulia248.github.io/Uni_notes/img/icon.png" alt="" width="72" height="72">
       <h1 class="page-title">Note title</h1>
       <p class="note-description">Write a short description of what these notes cover.</p>
     </header>
 
-    <iframe class="pdf-viewer" src="../pdf/your-note.pdf" title="Note title, PDF"></iframe>
-    <p class="pdf-fallback">If the PDF does not show, <a href="../pdf/your-note.pdf">open it in a new tab</a>.</p>
+      <!-- Index-->
+    <nav class="lessons-index" aria-labelledby="lessons-index-title">
+      <h2 class="lessons-index-title" id="lessons-index-title">Lessons index</h2>
+      <ol class="lessons-list">
+        <li><a href="..."></a>Lesson 2: Title of the lesson</li>
+        <li><a href="..."></a>Lesson 3: Title of the lesson</a></li>
+      </ol>
+    </nav>
 
-        <a class="class-link" href="">
-                <span class="class-name">Next Lesson -></span>
-              </a>
+      <!-- PDF-->
+    <iframe class="pdf-viewer" src="https://giulia248.github.io/Uni_notes/pdf/your-note.pdf"
+      title="Note title, PDF"></iframe>
+    <p class="pdf-fallback">If the PDF does not show, <a
+        href="https://giulia248.github.io/Uni_notes/pdf/your-note.pdf">open it in a new tab</a>.</p>
+
+
+          <!-- Next lesson-->
+    <a class="class-link" href="">
+      <span class="class-name">Next Lesson -></span>
+    </a>
   </main>
-  <script src="../js/version.js"></script>
+  <script src="https://giulia248.github.io/Uni_notes/js/version.js"></script>
 </body>
+
 </html>
