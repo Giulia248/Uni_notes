@@ -1,5 +1,6 @@
 <!doctype html>
 <html lang="en">
+
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -8,30 +9,37 @@
   <link rel="stylesheet" href="https://giulia248.github.io/Uni_notes/css/style.css">
   <link rel="stylesheet" href="https://giulia248.github.io/Uni_notes/css/notes.css">
 </head>
-<!--
-  How to use this template:
-  1. Put your PDF in the pdf folder, for example pdf/class-one-lecture-1.pdf.
-  2. Copy this file in the pages folder and rename it, for example pages/class-one.html.
-  3. Set data-year on the body to 1, 2 or 3. It picks the highlight colour of the year.
-  4. Change the title and the description.
-  5. Replace pdf/your-note.pdf with your file name, in both places (the viewer and the link below it).
-  6. Point the class link in index.html to the new file.
--->
+
 <body data-year="1">
   <main class="page note">
     <a class="back-link" href="https://giulia248.github.io/Uni_notes/">Back to all classes</a>
 
+    <!-- Title + Description-->
     <header class="page-header">
       <img class="page-icon" src="https://giulia248.github.io/Uni_notes/img/icon.png" alt="" width="72" height="72">
       <h1 class="page-title">Obiettivi del corso</h1>
-      <p class="note-description">Il cluster è finalizzato a fornire allo studente le conoscenze di base relative all'organizzazione dei sistemi di calcolo e alle infrastrutture di rete, necessarie per comprendere il funzionamento dei sistemi informatici moderni e i meccanismi che ne regolano l'esecuzione dei programmi, la gestione delle risorse e la comunicazione tra sistemi.</p>
+      <p class="note-description">Il cluster è finalizzato a fornire allo studente le conoscenze di base relative
+        all'organizzazione dei sistemi di calcolo e alle infrastrutture di rete, necessarie per comprendere il
+        funzionamento dei sistemi informatici moderni e i meccanismi che ne regolano l'esecuzione dei programmi, la
+        gestione delle risorse e la comunicazione tra sistemi.</p>
     </header>
 
-      <a class="class-link" href="https://giulia248.github.io/Uni_notes/pages/reti_cloud/reti_cloud_2.html">
-                <span class="class-name">Next Lesson -></span>
-              </a>
+    <!-- Index-->
+    <nav class="lessons-index" aria-labelledby="lessons-index-title">
+      <h3 class="lessons-index-title" id="lessons-index-title">Lessons index</h3>
+      <ol class="lessons-list">
+        <li><a href="https://giulia248.github.io/Uni_notes/pages/reti_cloud/reti_cloud_2.html">1.1.1 Segnali digitali,
+            codifica e spettro</a></li>
+      </ol>
+    </nav>
+
+    <!-- Next lesson -->
+    <a class="class-link" href="https://giulia248.github.io/Uni_notes/pages/reti_cloud/reti_cloud_2.html">
+      <span class="class-name">Next Lesson -></span>
+    </a>
 
   </main>
   <script src="https://giulia248.github.io/Uni_notes/js/version.js"></script>
 </body>
+
 </html>

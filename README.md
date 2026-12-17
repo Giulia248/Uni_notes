@@ -19,6 +19,27 @@ Each note is written as a PDF. A web page shows the title, a short description a
 | `css/`          | Styles: `style.css` for all pages, `notes.css` for note pages |
 | `js/version.js` | The site version, shown at the bottom right of every page     |
 | `img/`          | The site icon                                                 |
+| `serve.py`      | Local preview server                                          |
+
+### Run the site locally
+
+`serve.py` serves the site on your computer, so you can check it without deploying. It also replaces the deployed address (`https://giulia248.github.io/Uni_notes/`) with the local one, so the links in the pages work locally.
+
+To start the server, run this from the project folder:
+
+```bash
+python3 serve.py
+```
+
+Then open http://localhost:8000 in a browser. Refresh the page after you edit a file.
+
+To stop the server, press `Ctrl+C` in the terminal where it is running.
+
+If the port is already in use, an earlier server is still running. Stop it with:
+
+```bash
+pkill -f "python3 serve.py"
+```
 
 ### Version
 
@@ -45,6 +66,27 @@ Ogni appunto è scritto in PDF. Una pagina web mostra il titolo, una breve descr
 | `css/`          | Stili: `style.css` per tutte le pagine, `notes.css` per le pagine degli appunti |
 | `js/version.js` | La versione del sito, mostrata in basso a destra in ogni pagina                 |
 | `img/`          | L'icona del sito                                                                |
+| `serve.py`      | Server locale per l'anteprima                                                   |
+
+### Eseguire il sito in locale
+
+`serve.py` serve il sito sul tuo computer, così puoi controllarlo senza pubblicarlo. Sostituisce anche l'indirizzo pubblicato (`https://giulia248.github.io/Uni_notes/`) con quello locale, così i link nelle pagine funzionano in locale.
+
+Per avviare il server, esegui questo comando dalla cartella del progetto:
+
+```bash
+python3 serve.py
+```
+
+Poi apri http://localhost:8000 in un browser. Aggiorna la pagina dopo aver modificato un file.
+
+Per fermare il server, premi `Ctrl+C` nel terminale in cui è in esecuzione.
+
+Se la porta è già in uso, un server precedente è ancora attivo. Fermalo con:
+
+```bash
+pkill -f "python3 serve.py"
+```
 
 ### Versione
 
